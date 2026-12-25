@@ -29,10 +29,12 @@ url = "https://github.com/onelf-pkgs/gtk/releases/download/v{version}/gtk3-{arch
 x86_64 = "eadb7e22b8afff286414b648d29f0c3656707d35d7f2531c93cdefa5aba6bf3b"
 
 # The GL build fetched at launch on hosts whose own stack is missing,
-# from the org's LLVM-free Mesa. Bump the three together.
+# from the org's LLVM-free Mesa. The control repository moves it to each
+# new Mesa release and raises `release` by one.
 [gl-build]
 version = "26.3.0-1"
 url = "https://github.com/onelf-pkgs/mesa/releases/download/v{version}/gl-{arch}.onelf"
+upstream = { github = "onelf-pkgs/mesa", tag = "^v([0-9.]+-[0-9]+)$" }
 
 [gl-build.blake3]
 x86_64 = "22aefd1ea3a2ea229b0d9241c102c0e9735ae548de2449bf3b5f8ef5f974ea43"
