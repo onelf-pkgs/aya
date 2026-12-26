@@ -8,7 +8,7 @@
 # upstream releases and resets `release` to 1. Raise `release` by hand
 # when the recipe changes and the sources do not.
 name = "aya"
-release = 3
+release = 4
 arches = ["x86_64"]
 self-update = true
 
@@ -32,9 +32,9 @@ x86_64 = "eadb7e22b8afff286414b648d29f0c3656707d35d7f2531c93cdefa5aba6bf3b"
 # from the org's LLVM-free Mesa. The control repository moves it to each
 # new Mesa release and raises `release` by one.
 [gl-build]
-version = "26.3.0-1"
+version = "26.3.3-1"
 url = "https://github.com/onelf-pkgs/mesa/releases/download/v{version}/gl-{arch}.onelf"
 upstream = { github = "onelf-pkgs/mesa", tag = "^v([0-9.]+-[0-9]+)$" }
 
 [gl-build.blake3]
-x86_64 = "22aefd1ea3a2ea229b0d9241c102c0e9735ae548de2449bf3b5f8ef5f974ea43"
+x86_64 = "0f8d81ba74ec0e38c6c1e1ed9618de824dde5cd0d612b4865f5b8640d8454126"
